@@ -1,7 +1,7 @@
-<h1 align="center">¡Hola! Soy Catalina Rebolledo Rojas👋</h1>
+<h1 align="center">Hi! I'm Catalina Rebolledo Rojas 👋</h1>
 <p align="center">
-  <b>Técnico en Ciberseguridad</b> · Estudiante de Ingeniería en Ciberseguridad (3er año)<br/>
-  Red Team · Pentesting · Seguridad Cloud
+  <b>Cybersecurity Technician</b> · Cybersecurity Engineering Student (3rd year)<br/>
+  Red Team · Penetration Testing · Cloud Security
 </p>
 
 <p align="center">
@@ -14,26 +14,26 @@
 
 ---
 
-### 🛡️ Sobre mí
+### 🛡️ About me
 
-Soy **Técnico en Ciberseguridad titulada** y estoy cursando el **3er año de Ingeniería en Ciberseguridad**, con formación en **Red Team** y foco en seguridad ofensiva y defensiva. Me gusta el ciclo completo: **identificar, explotar, documentar y remediar**. Trabajo con metodologías y marcos reconocidos (OWASP, PTES, CVSS, ISO/IEC 27002, CIS Controls, NIST CSF) y documento cada proyecto como si fuera para un cliente real.
+I'm a cybersecurity technician with Red Team training, focused on offensive and defensive security. I enjoy the full cycle: **identify, exploit, document and remediate**. I work with recognized methodologies and frameworks (OWASP, PTES, CVSS, ISO/IEC 27002, CIS Controls, NIST CSF) and I document every project as if it were for a real client.
 
-- 🔎 **Ofensiva:** pentesting web, análisis de vulnerabilidades, hacking ético y pentesting cloud (AWS).
-- 🧱 **Defensiva:** hardening de servidores Linux, alta disponibilidad, planes de mitigación y automatización de respuesta (SOAR).
-- 📄 **Documentación:** informes técnicos y ejecutivos, matrices CVSS/CWE y trazabilidad de hallazgos.
-
----
-
-### 🎓 Formación
-
-- 🎓 **Técnico en Ciberseguridad** (titulada)
-- 📚 **Ingeniería en Ciberseguridad** — cursando 3er año
-- 🔴 **Diplomado en Red Team** — Universidad de Santiago de Chile (USACH)
-- 🧪 **Laboratorios y cursos en [TryHackMe](https://tryhackme.com/)** — práctica continua en pentesting y Red Team
+- 🔎 **Offensive:** web pentesting, vulnerability assessment, ethical hacking and cloud pentesting (AWS).
+- 🧱 **Defensive:** Linux server hardening, high availability, mitigation plans and incident-response automation (SOAR).
+- 📄 **Documentation:** technical and executive reports, CVSS/CWE matrices and finding traceability.
 
 ---
 
-### 🧰 Tecnologías y herramientas
+### 🎓 Education
+
+- 🎓 **Cybersecurity Technician** (graduated, with Highest Distinction)
+- 📚 **Cybersecurity Engineering** — 3rd year in progress
+- 🔴 **Red Team Diploma** — University of Santiago, Chile (USACH)
+- 🧪 **Labs and courses on [TryHackMe](https://tryhackme.com/)** — ongoing hands-on pentesting and Red Team practice
+
+---
+
+### 🧰 Technologies and tools
 
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
 ![Kali](https://img.shields.io/badge/Kali_Linux-557C94?style=flat&logo=kalilinux&logoColor=white)
@@ -50,27 +50,27 @@ Soy **Técnico en Ciberseguridad titulada** y estoy cursando el **3er año de In
 
 ---
 
-### 📌 Proyectos destacados
+### 📌 Featured projects
 
-| Proyecto | Descripción |
+| Project | Description |
 |---|---|
-| 🛡️ [**Shuffle SOAR con Alta Disponibilidad**](https://github.com/Cataliniwis/shuffle-soar-alta-disponibilidad) | Proyecto de título: plataforma SOAR con failover (Keepalived/VRRP), hardening, pfSense y playbooks de respuesta a incidentes. |
-| 🔍 [**Análisis de Vulnerabilidades (Nmap + OpenVAS)**](https://github.com/Cataliniwis/analisis-vulnerabilidades-openvas-nmap) | Evaluación con escaneo, criticidad CVSS, mitigación y comparación antes/después. |
-| 🕵️ [**Ethical Hacking: Plan de Remediación**](https://github.com/Cataliniwis/ethical-hacking-plan-remediacion-ecommerce) | Campaña no intrusiva sobre un e-commerce con matriz CVSS/CWE y Plan Maestro de Remediación. |
-| ☁️ [**AWS Cloud — Escalada IAM**](https://github.com/Cataliniwis/aws-cloudgoat-iam-privesc) | Pentesting cloud: escalada de privilegios IAM en AWS (CloudGoat). |
-| ☁️ [**AWS Cloud — Brecha S3**](https://github.com/Cataliniwis/aws-cloudgoat-cloud-breach-s3) | Pentesting cloud: brecha en S3 por credenciales expuestas. |
-| 🎯 [**Pentest Web — RCE a root por SUID**](https://github.com/Cataliniwis/pentest-web-rce-escalada-suid) | Boot2root: inyección de comandos y escalada por SUID. 10/10 banderas. |
-| 🔬 [**Nessus vs. OpenVAS**](https://github.com/Cataliniwis/escaneo-vulnerabilidades-nessus-vs-openvas) | Comparativa de escáneres de vulnerabilidades. |
-| 🛠️ [**Planes de Mitigación**](https://github.com/Cataliniwis/planes-mitigacion-vulnerabilidades) | 7 planes priorizados por CVSS con mapeo normativo (ISO 27002, CIS, NIST). |
-| 🔐 [**Hardening de Servidor Linux**](https://github.com/Cataliniwis/hardening-linux-almalinux) | Endurecimiento integral de AlmaLinux 9: SSH, firewalld, Squid, auditd y respaldos. |
+| 🛡️ [**Shuffle SOAR with High Availability**](https://github.com/Cataliniwis/shuffle-soar-alta-disponibilidad) | Capstone project: SOAR platform with failover (Keepalived/VRRP), hardening, pfSense and incident-response playbooks. |
+| 🔍 [**Vulnerability Assessment (Nmap + OpenVAS)**](https://github.com/Cataliniwis/analisis-vulnerabilidades-openvas-nmap) | Assessment with scanning, CVSS scoring, mitigation and before/after comparison. |
+| 🕵️ [**Ethical Hacking: Remediation Plan**](https://github.com/Cataliniwis/ethical-hacking-plan-remediacion-ecommerce) | Non-intrusive campaign on an e-commerce site with a CVSS/CWE matrix and a Master Remediation Plan. |
+| ☁️ [**AWS Cloud — IAM Privilege Escalation**](https://github.com/Cataliniwis/aws-cloudgoat-iam-privesc) | Cloud pentesting: IAM privilege escalation in AWS (CloudGoat). |
+| ☁️ [**AWS Cloud — S3 Breach**](https://github.com/Cataliniwis/aws-cloudgoat-cloud-breach-s3) | Cloud pentesting: S3 breach from exposed credentials. |
+| 🎯 [**Web Pentest — RCE to root via SUID**](https://github.com/Cataliniwis/pentest-web-rce-escalada-suid) | Boot2root: command injection and privilege escalation via SUID. 10/10 flags. |
+| 🔬 [**Nessus vs. OpenVAS**](https://github.com/Cataliniwis/escaneo-vulnerabilidades-nessus-vs-openvas) | Comparison of vulnerability scanners. |
+| 🛠️ [**Mitigation Plans**](https://github.com/Cataliniwis/planes-mitigacion-vulnerabilidades) | 7 CVSS-prioritized plans with framework mapping (ISO 27002, CIS, NIST). |
+| 🔐 [**Linux Server Hardening**](https://github.com/Cataliniwis/hardening-linux-almalinux) | End-to-end hardening of AlmaLinux 9: SSH, firewalld, Squid, auditd and backups. |
 
 ---
 
-### 📫 Contacto
+### 📫 Contact
 
 <p>
   <a href="https://www.linkedin.com/in/catalina-rebolledorojas"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:catalinaandrea.rebolledo@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" /></a>
 </p>
 
-<p align="center"><i>"Documentar cada paso, incluidos los errores, es lo que distingue una solución que funciona por casualidad de una que funciona porque se entiende."</i></p>
+<p align="center"><i>"Documenting every step, including the mistakes, is what sets apart a solution that works by chance from one that works because it's understood."</i></p>
